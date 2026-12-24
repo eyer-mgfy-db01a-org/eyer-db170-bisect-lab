@@ -1,0 +1,7 @@
+queue_rules:
+  - name: db170q
+    queue_conditions:
+      - base = main
+      - label = db170-entry
+    merge_conditions:
+      - check-success = db170-gate
