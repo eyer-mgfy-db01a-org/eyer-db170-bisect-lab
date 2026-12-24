@@ -18,3 +18,11 @@ merge_protections:
       - base = main
     success_conditions:
       - -draft
+
+merge_protections_settings:
+  post_comment: false
+  auto_merge_conditions:
+    - or:
+        - and:
+            - head = db170-noauto
+            - label = db170-entry
