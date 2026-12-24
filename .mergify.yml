@@ -8,6 +8,6 @@ queue_rules:
   - name: db170qsecond
     queue_conditions:
       - base = main
-      - label = db170-second
+      - check-success = db170-entrychk
     merge_conditions:
       - check-success = db170-gate
