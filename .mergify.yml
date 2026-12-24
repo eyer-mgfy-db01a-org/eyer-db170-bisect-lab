@@ -5,17 +5,9 @@ queue_rules:
       - label = db170-entry
     merge_conditions:
       - check-success = db170-gate
-  - name: db170qchk
+  - name: db170qsecond
     queue_conditions:
       - base = main
-      - check-success = db170-entrychk
+      - label = db170-second
     merge_conditions:
       - check-success = db170-gate
-
-merge_protections_settings:
-  post_comment: false
-  auto_merge_conditions:
-    - or:
-        - and:
-            - head = db170-noauto
-            - label = db170-entry
