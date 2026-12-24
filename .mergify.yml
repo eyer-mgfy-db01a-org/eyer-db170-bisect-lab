@@ -5,3 +5,10 @@ queue_rules:
       - label = db170-entry
     merge_conditions:
       - check-success = db170-gate
+
+merge_protections:
+  - name: db170-ready
+    if:
+      - base = main
+    success_conditions:
+      - -draft
