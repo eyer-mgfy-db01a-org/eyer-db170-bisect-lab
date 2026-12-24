@@ -6,6 +6,13 @@ queue_rules:
     merge_conditions:
       - check-success = db170-gate
 
+merge_protections:
+  - name: db170-ready
+    if:
+      - base = main
+    success_conditions:
+      - -draft
+
 merge_protections_settings:
   post_comment: false
   auto_merge_conditions:
